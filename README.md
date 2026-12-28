@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # THIRAL Backend
 
 Backend API foundation for THIRAL, a platform for manufacturing collaboration, talent opportunities, mentorship, and research connections. This repository currently contains the backend only; a frontend can be added later as a separate application.
@@ -42,3 +43,6 @@ See `backend/.env.example`. Set a unique `JWT_SECRET_KEY` before deployment. Set
 ## Backend modules
 
 The backend is organized as a modular monolith under `backend/app`: authentication and profiles, companies and services, industrial requirements, connections, jobs and internships with applications, mentorship, matching, notifications, and admin user management. Role and resource ownership checks are applied to protected operations.
+=======
+# THIRAL
+>>>>>>> origin/main
